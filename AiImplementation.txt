@@ -1,0 +1,9 @@
+The player class holds shared behavior between human Players and AI Players, this is the Parent Class for an AIPlayer.
+AIPlayer should implement a player and replace the parts of humans with code. When constructing it should do everything
+the Player does like be assigned a deck, however everything in Player class, which requires human interference should
+be coded in with the only thing requiring changing by a human being the level of difficulty for the AI. Using a while
+loop in a game like this or a game with a boolean flag that runs until the game is over, and runs something like
+chooseMove() is a great way to implement this letting players run their turn and then moving on to an AI and then
+automatically flowing the game which can be a problem with a proper AI opposed to this type of game intelligence.
+This structure is also good for making other types of players in the design, for example an online player or maybe
+a local player with more cards for special game modes.
